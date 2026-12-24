@@ -4,12 +4,12 @@
   "title": "First Dance - music box & piano",
   "km": "រាំដំបូង - ប្រអប់តន្ត្រី",
   "tags": [
+   "wedding",
+   "engagement",
    "anniversary",
    "baby",
    "baby_month",
-   "engagement",
-   "haircut",
-   "wedding"
+   "haircut"
   ],
   "path": "/audio/first-dance.mp3"
  },
@@ -44,5 +44,87 @@
    "party"
   ],
   "path": "/audio/bright-future.mp3"
+ },
+ {
+  "id": "auld-lang-syne",
+  "title": "Auld Lang Syne - New Year",
+  "km": "បទចាស់ឆ្នាំថ្មីសកល",
+  "tags": [
+   "greeting",
+   "w_new_year",
+   "party"
+  ],
+  "path": "/audio/auld-lang-syne.mp3"
+ },
+ {
+  "id": "auld-lang-syne-party",
+  "title": "Auld Lang Syne - party",
+  "km": "បទចាស់ឆ្នាំថ្មី - សប្បាយ",
+  "tags": [
+   "greeting",
+   "w_new_year",
+   "party"
+  ],
+  "path": "/audio/auld-lang-syne-party.mp3"
+ },
+ {
+  "id": "new-year-lights",
+  "title": "New Year Lights",
+  "km": "ពន្លឺឆ្នាំថ្មី",
+  "tags": [
+   "greeting",
+   "w_new_year",
+   "party",
+   "grand_opening"
+  ],
+  "path": "/audio/new-year-lights.mp3"
+ },
+ {
+  "id": "new-year-wish",
+  "title": "A New Year Wish - soft",
+  "km": "ពរឆ្នាំថ្មី - ស្រទន់",
+  "tags": [
+   "greeting",
+   "w_new_year",
+   "w_other",
+   "w_christmas_thanks"
+  ],
+  "path": "/audio/new-year-wish.mp3"
+ },
+ {
+  "id": "we-wish-you",
+  "title": "We Wish You a Merry Christmas & Happy New Year",
+  "km": "ជូនពរបុណ្យណូអែល និងឆ្នាំថ្មី",
+  "tags": [
+   "greeting",
+   "w_christmas",
+   "w_christmas_thanks",
+   "w_christmas_sale",
+   "w_christmas_party",
+   "w_new_year"
+  ],
+  "path": "/audio/we-wish-you.mp3"
+ },
+ {
+  "id": "khmer-new-year",
+  "title": "Khmer New Year",
+  "km": "រីករាយចូលឆ្នាំខ្មែរ",
+  "tags": [
+   "greeting",
+   "w_khmer_new_year",
+   "w_water_festival",
+   "party"
+  ],
+  "path": "/audio/khmer-new-year.mp3"
+ },
+ {
+  "id": "lunar-new-year",
+  "title": "Lunar New Year",
+  "km": "ចូលឆ្នាំចិន - លាភសំណាង",
+  "tags": [
+   "greeting",
+   "w_chinese_new_year"
+  ],
+  "path": "/audio/lunar-new-year.mp3"
  }
 ]
